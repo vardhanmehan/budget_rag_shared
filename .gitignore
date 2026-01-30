@@ -1,0 +1,8 @@
+budget_rag_shared.egg-info/
+*.pyc
+__pycache__/
+build/
+dist/
+.DS_Store
+*.so
+.env
